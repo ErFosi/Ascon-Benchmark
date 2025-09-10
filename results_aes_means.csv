@@ -1,0 +1,10 @@
+Algorithm,File,MeanEncTime,MeanDecTime
+AES-128-CBC,alpine-standard-3.22.1-x86.iso,0.192372,0.088184
+AES-128-CTR,alpine-standard-3.22.1-x86.iso,0.060870,0.074384
+AES-128-GCM,alpine-standard-3.22.1-x86.iso,0.069736,0.089930
+AES-192-CBC,alpine-standard-3.22.1-x86.iso,0.230693,0.090336
+AES-192-CTR,alpine-standard-3.22.1-x86.iso,0.072482,0.088252
+AES-192-GCM,alpine-standard-3.22.1-x86.iso,0.077344,0.088756
+AES-256-CBC,alpine-standard-3.22.1-x86.iso,0.258539,0.101860
+AES-256-CTR,alpine-standard-3.22.1-x86.iso,0.075302,0.099345
+AES-256-GCM,alpine-standard-3.22.1-x86.iso,0.080868,0.096327

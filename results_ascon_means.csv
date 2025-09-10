@@ -1,0 +1,4 @@
+Algorithm,File,MeanEncTime,MeanDecTime
+asconaead128,alpine-standard-3.22.1-x86.iso,0.528637,0.609774
+ascon128av12,alpine-standard-3.22.1-x86.iso,0.525951,0.586635
+ascon80pqv12,alpine-standard-3.22.1-x86.iso,0.614540,0.669494

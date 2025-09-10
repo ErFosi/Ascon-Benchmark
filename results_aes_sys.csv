@@ -1,0 +1,10 @@
+Algorithm,File,EncTime,DecTime,UserTime,SystemTime,MaxMemKB
+AES-128-CBC,alpine-standard-3.22.1-x86.iso,0.259910,0.193975,0.24,0.46,656496
+AES-192-CBC,alpine-standard-3.22.1-x86.iso,0.195899,0.107127,0.20,0.15,656292
+AES-256-CBC,alpine-standard-3.22.1-x86.iso,0.280735,0.155838,0.27,0.22,656384
+AES-128-CTR,alpine-standard-3.22.1-x86.iso,0.067079,0.093268,0.11,0.11,656284
+AES-192-CTR,alpine-standard-3.22.1-x86.iso,0.072527,0.112525,0.11,0.13,656420
+AES-256-CTR,alpine-standard-3.22.1-x86.iso,0.079385,0.093288,0.13,0.10,656560
+AES-128-GCM,alpine-standard-3.22.1-x86.iso,0.115923,0.166996,0.09,0.28,656512
+AES-192-GCM,alpine-standard-3.22.1-x86.iso,0.076791,0.110870,0.11,0.14,656392
+AES-256-GCM,alpine-standard-3.22.1-x86.iso,0.092922,0.109557,0.16,0.10,656384
